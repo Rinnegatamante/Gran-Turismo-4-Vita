@@ -29,6 +29,17 @@ Native PS Vita port of Gran Turismo 4 based on [GT4 Revisited](https://github.co
 
 ## Changelog
 
+### v.0.9.5
+
+- Significantly improved framerate in several menus of the game (car selection, used car dealerships, GT mode world map, etc).
+- Reduced car preview loading times and stuttering when browsing through vehicles.
+- Reduced loading times after finishing a race.
+- Fixed a bug causing a crash when attempting to access Arcade mode with PAL version of the game.
+- Severely reduced memory usage, this will fix bad_alloc errors.
+- Improved memory management to minimize fragmentation, this will lead to more memory available for mods and marginally better performances.
+- Fixed a bug that could cause a race to not start and the engine to drop back to the event selection screen.
+- Better logging for when an error happens.
+
 ### v.0.9
 
 - First release.
