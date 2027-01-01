@@ -29,6 +29,27 @@ Native PS Vita port of Gran Turismo 4 based on [GT4 Revisited](https://github.co
 
 ## Changelog
 
+### v.1.0
+
+- Updated GT4-Revisited core to v.0.5.0.
+- Gran Turismo 4 Spec-II is now supported (Check GT4-Revisited repo for setup instructions).
+- Updated vitaGL to latest private version.
+- Significantly improved framerate during menu transitions.
+- Significantly improved framerate in replays and pre-race shots.
+- Changed default Depth of Field value to Standard. (If you have it still at High, reduce it if you notice major framerate issues).
+- Improved memory management of the game: all reported bad_allocs are solved.
+- Fixed a memleak eventually leading to bad_alloc issues.
+- Fixed the National A license tests kicking back the player to the tests selection screen.
+- Fixed flickering and rendering issues in a few stages (eg: Tokyo R246 race).
+- Fixed flickering issues during the intro FMV and in other background FMVs in the menus.
+- Fixed tilt steering not working.
+- Added an option to enable the L2/R2 mapping on rearpad for grip users.
+- Fixed the wheels of the blue Renault 5 Turbo '80 always being red.
+- Fixed the racing stripes of the Ford GT '05 being drawn over its license plate.
+- Fixed an issue causing framedrops during custom songs changes.
+- Fixed a bug causing photos to become black in certain circumstances.
+- Fixed a bug causing some textures to become invisible in certain circumstances.
+
 ### v.0.9.5
 
 - Significantly improved framerate in several menus of the game (car selection, used car dealerships, GT mode world map, etc).
